@@ -1,0 +1,13 @@
+# JetBrains IDE settings
+.idea/
+
+# Dependencies
+node_modules/
+
+# OS-generated files (good practice to include)
+.DS_Store
+Thumbs.db
+
+# Logs & Environment variables
+*.log
+.env
